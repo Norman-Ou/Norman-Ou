@@ -30,9 +30,9 @@ This work provides a novel method for generating disaster-affected remote sensin
 
 ### [Urban Visual Intelligence Lab Website](https://urban-visual-intelligence-pku.github.io) - PKU
 
-I built the website for our lab at Peking University. The skyline on the right of the hero has a small easter egg: it's typography. The left side is PKU's West Gate, drawn with the names of our team members; the right side is Beijing's CBD, where every tower is built from the titles of our publications.
+I built the bilingual (中文 / English) website for our lab at Peking University. The skyline on the right of the hero has a small easter egg: it's typography. The left side is PKU's West Gate, drawn with the names of our team members; the right side is Beijing's CBD, where every tower is built from the titles of our publications.
 
-<img alt="Urban Visual Intelligence Lab website" src="assets/uvi-lab-website.webp" />
+<img alt="Urban Visual Intelligence Lab website, Chinese and English versions" src="assets/uvi-lab-website-zh-en.webp" />
 
 ### Line Art to Anime
 
