@@ -28,6 +28,12 @@ This work provides a novel method for generating disaster-affected remote sensin
 
 ## Things I've Been Creating
 
+### [Urban Visual Intelligence Lab Website](https://urban-visual-intelligence-pku.github.io) - PKU
+
+I built the website for our lab at Peking University. The skyline on the right of the hero has a small easter egg: it's typography. The left side is PKU's West Gate, drawn with the names of our team members; the right side is Beijing's CBD, where every tower is built from the titles of our publications.
+
+<img alt="Urban Visual Intelligence Lab website" src="assets/uvi-lab-website.webp" />
+
 ### Line Art to Anime
 
 I developed a ControlNet model designed to transform line art into fully colored anime-style images. This model enables precise and high-quality generation by conditioning the diffusion process on clean line drawings, making it easier to create vibrant and consistent anime artwork from simple sketches.
