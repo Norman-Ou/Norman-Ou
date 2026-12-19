@@ -4,11 +4,7 @@
 
 PhD student at the [Urban Visual Intelligence Lab](https://urbanvis.org/en/), Institute of Remote Sensing and GIS, Peking University, advised by Prof. Fan Zhang. I'm exploring applications of AI in science.
 
-**Research interests**
-
-- GeoAI
-- Remote sensing multimodal LLMs and agents
-- Urban perception and spatial reasoning
+**Research interests: GeoAI, Remote sensing multimodal LLMs and agents, Urban perception and spatial reasoning**
 
 I'm also working on AGI in anime domain, including text-to-image, image-to-image, prompt helper, blending creativity with machine learning, and moderation algorithm.
 
